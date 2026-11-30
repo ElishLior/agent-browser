@@ -2,6 +2,8 @@
 
 Instructions for AI coding agents working with this codebase.
 
+Be empirical; prove empirically. For work here, follow [Home Harness policy](https://github.com/ElishLior/home-harness/blob/dev/AGENTS.md), apply [D16 in DECISIONS.md](https://github.com/ElishLior/home-harness/blob/dev/DECISIONS.md), and use the [software-factory route](https://github.com/ElishLior/home-harness/blob/dev/tasks/software-factory.md).
+
 ## Package Manager
 
 This project uses **pnpm**. Always use `pnpm` instead of `npm` or `yarn` for installing dependencies, running scripts, etc. (e.g., `pnpm install`, `pnpm run build`).
